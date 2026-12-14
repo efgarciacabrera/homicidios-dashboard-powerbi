@@ -27,4 +27,4 @@ Se necesita Power BI Desktop. Al abrir el archivo, es posible que Power BI muest
 
 ## Sobre esta versión
 
-Este proyecto fue la primera aproximación a esta pregunta de investigación, realizada en el curso de Data Analysis de Coderhouse. Un tratamiento más riguroso de la misma hipótesis —con procesamiento de los datos en Python, modelos de regresión y un marco explícito de correlación vs. causalidad— se desarrolló después en el curso de Data Science I: [homicidios-pandemia-argentina](https://github.com/efgarcicabrera/homicidios-pandemia-argentina) (próximamente).
+Este proyecto fue la primera aproximación a esta pregunta de investigación, realizada en el curso de Data Analysis de Coderhouse. Un tratamiento más riguroso de la misma hipótesis —con procesamiento de los datos en Python, modelos de regresión y un marco explícito de correlación vs. causalidad— se desarrolló después en el curso de Data Science I: [homicidios-pandemia-argentina](https://github.com/efgarciacabrera/homicidios-pandemia-argentina).
